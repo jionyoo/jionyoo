@@ -1,6 +1,6 @@
 # Current Skill Matrix
 
-마지막 업데이트: 2026.10
+마지막 업데이트: 2026.11
 
 ---
 
@@ -10,6 +10,7 @@
 | --- | --- | --- |
 | ChatGPT | Advanced | 기획, 리서치, 문서 작성, 이미지 생성, 문제 분석 |
 | Claude | Advanced | Cowork, Code, 문서·PPT·웹 제작, Figma 연동 |
+| Codex | Intermediate | 기존 작업 인계, GitHub 포트폴리오 문서·이미지 정리와 공개 링크 검증 |
 | Gemini | Intermediate | 리서치, 번역, 검수, 이미지 생성 |
 | Prompt Engineering | Advanced | AI 이미지 생성, 결과 제어, 업무용 프롬프트 설계 |
 | Vertex AI | Beginner | AI 검수 및 운영 구조 이해 |
@@ -70,6 +71,7 @@
 | --- | --- | --- |
 | Claude Cowork | Intermediate | 리서치·문서·PPT 등 업무 Workflow 활용 |
 | Claude Code | Intermediate | 바이브 코딩, 웹 PPT 및 마루포토 웹서비스 개발 |
+| Codex | Intermediate | Claude 작업 인계 → 저장소 자료 대조 → Markdown 수정 → GitHub 반영·검증 |
 | MCP | Beginner | 외부 서비스 및 Figma 연동 경험 |
 | AI Document Workflow | Intermediate | 조사 → 정리 → 문서 제작 → 검수 |
 | AI Design Workflow | Intermediate | AI 이미지 생성 → Figma 디자인 연결 |

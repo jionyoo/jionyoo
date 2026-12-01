@@ -30,9 +30,10 @@ Product Operations, 서비스 기획, UI/UX, AI 활용까지 업무 범위를 �
 
 ### AI Workflow
 
-- ChatGPT / Claude / Gemini 활용
+- ChatGPT / Claude / Codex / Gemini 활용
 - AI 이미지 생성 및 프롬프트 설계
 - Claude Cowork / Code 활용
+- Codex로 기존 작업을 이어받아 GitHub 포트폴리오 정리·검증
 - Figma × AI 디자인 Workflow
 - AI를 활용한 문서·PPT·웹 결과물 제작
 - Claude Code를 활용한 웹서비스 개발 (React · TypeScript)
@@ -53,6 +54,7 @@ Product Operations, 서비스 기획, UI/UX, AI 활용까지 업무 범위를 �
 
 - ChatGPT
 - Claude / Claude Code / Cowork
+- Codex
 - Gemini
 - Prompt Engineering
 - AI Image Generation
@@ -118,7 +120,7 @@ Product Operations, 서비스 기획, UI/UX, AI 활용까지 업무 범위를 �
 
 | 월 | 핵심 |
 |---|---|
-| [2026.11](./monthly-growth/2026.11.md) | 다국어 스토어 소재, 네이버 광고 실험, Picme Cam 기획·검증 |
+| [2026.11](./monthly-growth/2026.11.md) | 다국어 스토어 소재, 광고 실험, Picme Cam 기획·검증, Codex 활용 |
 | [2026.10](./monthly-growth/2026.10.md) | 마루포토 웹서비스 개발, App Store 심사 통과, 갤럭시 폴드 QA |
 | [2026.09](./monthly-growth/2026.09.md) | 일본 콘비니 웹 53개 화면 설계, Figma × Claude 워크플로우 |
 | [2026.08](./monthly-growth/2026.08.md) | 보정 매출 전월 대비 약 52% 증가, 운전면허 앱 재출시 |

@@ -100,6 +100,7 @@ Product Operations, 서비스 기획, UI/UX, AI 활용까지 업무 범위를 �
 |---|---|
 | [🇯🇵 Maroofoto · 일본 콘비니 증명사진 웹](./portfolio/japan-convenience-print-web/) | 53개 화면 설계 → React로 17개 화면 구현 (진행 중) · [사이트](https://maroofoto.com) |
 | [📱 픽미 스토어 스크린샷 & App Store 심사 대응](./portfolio/picme-store-screenshots/) | 한·일·미 스토어 이미지 제작, 반려 대응 끝에 10월 심사 통과 |
+| [📷 Picme Cam · 기획·카메라 제작·실기기 검증](./portfolio/picme-cam/) | 첫 콘셉트 검토, 촬영·제작 UX 제안, 카메라 프리셋 제작과 아이폰 QA |
 | [🖨 실물사진 인화 품질 개선](./portfolio/print-quality-improvement/) | 고객 피드백 → 생산 과정 점검 → 색 빠짐 원인 확인 · 수정 |
 | [📲 픽미 폴더블 기기 UI QA](./portfolio/foldable-device-qa/) | 1점 리뷰 → 원격 테스트랩 재현 → 우선순위 보고 → 4일 만에 수정 |
 | [🚘 운전면허 필기 앱 리뉴얼](./portfolio/driving-license-app-renewal/) | iOS / Android 재출시, 4개 언어 스토어 스크린샷 40종 |
@@ -117,6 +118,7 @@ Product Operations, 서비스 기획, UI/UX, AI 활용까지 업무 범위를 �
 
 | 월 | 핵심 |
 |---|---|
+| [2026.11](./monthly-growth/2026.11.md) | 다국어 스토어 소재, 네이버 광고 실험, Picme Cam 기획·검증 |
 | [2026.10](./monthly-growth/2026.10.md) | 마루포토 웹서비스 개발, App Store 심사 통과, 갤럭시 폴드 QA |
 | [2026.09](./monthly-growth/2026.09.md) | 일본 콘비니 웹 53개 화면 설계, Figma × Claude 워크플로우 |
 | [2026.08](./monthly-growth/2026.08.md) | 보정 매출 전월 대비 약 52% 증가, 운전면허 앱 재출시 |
